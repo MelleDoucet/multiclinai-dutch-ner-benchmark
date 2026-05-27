@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+logs/
+outputs/
+MultiClinAI-training+NER_test_bg_v1.2.1_260320/
+
